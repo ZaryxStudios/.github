@@ -81,8 +81,8 @@ We build modular, high-performance plugins organized across three focused divisi
 <sub>Lead Developer · Founder</sub><br><br>
 </td>
 <td align="center" width="33%">
-<a href="https://github.com/CapitoMC">
-<img src="https://github.com/CapitoMC.png" width="72px" style="border-radius:50%" />
+<a href="https://github.com/Vyran1">
+<img src="https://github.com/Vyran1.png" width="72px" style="border-radius:50%" />
 </a>
 <br><br>
 <strong>Vyran1</strong><br>
