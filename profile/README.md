@@ -39,19 +39,7 @@ We build modular, high-performance plugins organized across three focused divisi
 | **[Okaso](https://github.com/ZaryxStudios/OkasoFramework)** — Okaso | A framework to help developers to build spigot plugins | `Launched and updating` | Free & OpenSource |
 | **Proyect Alpha** | 👀👀👀 | `In development stage` | - |
  
-<br>
- 
-### Capito - *Proyects*
- 
-| Proyect | Description | Status | License |
-|--------|------|--------|---------|
-| **Fire** — Minions Core | Automated minion system for resource gathering | `In Development` | Free |
-| **[Bonty](https://github.com/ZaryxStudios/Bonty)** — KoTH Plugin | King of the Hill with custom zones and rewards | `Launched` | Free & OpenSource |
-| **Limbo** — BoxPvP Core | Complete BoxPvP with kits, arenas & stats | `Stopped` | Paid |
-| **Sufaris** — Management Core | Server management suite with moderation tools | `Stopped` | Paid |
-| **Hydra** — Cosmetics Core | Cosmetic decorations and gadgets to users | `Stopped` | Free |
-| **Artemis** — Minecraft Server | A Survival RPG-OP gamemode (CUSTOM continuation) | `Stopped` | - |
- 
+
 <br>
  
 ### Anly - *Proyects*
