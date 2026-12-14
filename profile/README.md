@@ -37,7 +37,9 @@ We build modular, high-performance plugins organized across three focused divisi
 | **Crow** — Economy Core | Multi-currency economy system with bank support | `In testing stage` | Paid |
 | **[ZaryxDocs](https://store.zaryxstudios.dev/products/ZaryxDocs)** — Wiki Web | A documentation web to share development books | `Launched` | Paid |
 | **[Okaso](https://github.com/ZaryxStudios/OkasoFramework)** — Okaso | A framework to help developers to build spigot plugins | `Launched and updating` | Free & OpenSource |
-| **Proyect Alpha** | 👀👀👀 | `In development stage` | - |
+| **ZaryxWeb** | Our AIO website | `In production` | https://zaryxstudios.dev/ |
+| **Proyect Orion** | 👀👀👀 | `In development` | - |
+| **ZaryxProjectManagement** | Our project management software | `In development` | - |
  
 
 <br>
@@ -50,11 +52,11 @@ We build modular, high-performance plugins organized across three focused divisi
 | **[Clap](https://clap.zaryxstudios.dev)** — Translator Core | Multi-language translation system with API support | `EOL (End Of Life)` | - |
 | **LagDoctor** — Lag & Performance upgrader | Upgrade your server performance and remove the lag | `Stopped` | Paid |
 | **Surge** — Minecraft Server | A valorant game adapted in Minecraft | `Stopped` | - |
-| **Water** — Kits & Enchants | Custom kits and enchantment system | `In testing stage` | Free |
+| **Water** — Kits & Enchants | Custom kits and enchantment system | `Launched` | Free |
 | **Water+** — Kits & Enchants | Custom kits and enchantment system | `In development stage` | Paid |
 | **Orvian** — 👀 | Working to update! | `In development stage` | - |
-| **ZaryxWeb** | Our AIO website | `In development stage` | - |
-| **Proyect Orion** | 👀👀👀 | `In planning stage` | - |
+| **ZaryxWeb** | Our AIO website | `In production` | https://zaryxstudios.dev/ |
+| **Proyect Alpha** | 👀👀👀 | `In development stage` | - |
 
 ### Other proyects without developer assigned
 
